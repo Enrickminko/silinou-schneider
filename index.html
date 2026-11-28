@@ -1,21 +1,18 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enrick Schneider Minko — Full-Stack Engineer & UI/UX Designer</title>
-  <meta name="description" content="Portfolio de Minnko Pleheu Silinou Enrick Schneider — Développeur Full-Stack, Architectures Microservices, Designer UI/UX, Graphiste & Chef de Projet Agile certifié Google." />
+  <title>Enrick Schneider Minko — Frontend, Backend, UI Design & DevOps</title>
+  <meta name="description" content="Portfolio of Minko Pleheu Silinou Enrick Schneider — Frontend, Backend, UI Design & DevOps Engineer. Google Project Management Certified." />
 
-  
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Enrick Schneider Minko — Full-Stack Engineer & UI/UX Designer" />
-  <meta property="og:description" content="Architectures digitales sur-mesure, Microservices, Applications Mobiles, Design UI/UX & Identité Visuelle. Certifié Google Project Management." />
+  <meta property="og:title" content="Enrick Schneider Minko — Frontend, Backend, UI Design & DevOps" />
+  <meta property="og:description" content="Web & Mobile Applications, Software Architectures, UI/UX Design & Brand Identity." />
   <meta property="og:image" content="assets/portrait/portrait.jpg" />
 
-  
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23110E0A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%23D4A017' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='26' fill='%23D4A017'%3EES%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23110E0A'/%3E%3Cpolygon points='32,6 58,32 32,58 6,32' fill='none' stroke='%23D4A017' stroke-width='2.2'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='15' letter-spacing='1' fill='%23D4A017'%3EMSES%3C/text%3E%3C/svg%3E" />
 
-  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -26,15 +23,13 @@
 
   
   <div class="global-bg" aria-hidden="true"></div>
-
-  
+ 
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
-  
   <div class="preloader" id="preloader">
     <div class="preloader-inner">
-      <span class="preloader-tag">ENRICK SCHNEIDER MINKO</span>
+      <span class="preloader-tag">MINKO ENRICK SCHNEIDER</span>
       <div class="preloader-bar-wrap">
         <div class="preloader-bar" id="preloaderBar"></div>
       </div>
@@ -44,18 +39,29 @@
 
   
   <header class="navbar" id="navbar">
-    <a href="#hero" class="brand">ES<span>.</span></a>
+    <a href="#hero" class="brand brand-mses" aria-label="MSES Home">
+      <span class="mses-emblem">
+        <svg viewBox="0 0 44 44" width="38" height="38" fill="none" aria-hidden="true">
+          <polygon points="22,2 42,22 22,42 2,22" stroke="#D4A017" stroke-width="1.6" />
+          <polygon points="22,8 36,22 22,36 8,22" stroke="rgba(212,160,23,0.45)" stroke-width="1" />
+          <circle cx="22" cy="22" r="2.2" fill="#D4A017" />
+        </svg>
+      </span>
+      <span class="mses-letters">MSES</span>
+    </a>
+
     <nav class="nav-links" id="navLinks">
-      <a href="#about" data-fr="À propos" data-en="About">À propos</a>
-      <a href="#services" data-fr="Services" data-en="Services">Services</a>
-      <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
-      <a href="#studio" data-fr="Studio" data-en="Studio">Studio</a>
-      <a href="#certifications" data-fr="Certifications" data-en="Certifications">Certifications</a>
-      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+      <a href="#about" data-en="About Me" data-fr="À propos">About Me</a>
+      <a href="#description" data-en="Description" data-fr="Description">Description</a>
+      <a href="#services" data-en="Services" data-fr="Services">Services</a>
+      <a href="#projects" data-en="Projects" data-fr="Projets">Projects</a>
+      <a href="#studio" data-en="Logos & Flyers" data-fr="Logos & Flyers">Logos & Flyers</a>
+      <a href="#certifications" data-en="Certifications" data-fr="Certifications">Certifications</a>
+      <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
     </nav>
+
     <div class="nav-actions">
-      <button class="lang-toggle" id="langToggle" aria-label="Changer de langue">EN</button>
-      <a href="assets/cv/CV-Enrick-Schneider-Minko.pdf" download class="btn btn-gold btn-sm" data-fr="Télécharger CV" data-en="Download CV">Télécharger CV</a>
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">FR</button>
       <button class="menu-toggle" id="menuToggle" aria-label="Menu">
         <span></span><span></span>
       </button>
@@ -69,67 +75,66 @@
 
     <div class="container hero-content">
       <div class="hero-text reveal">
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          <span data-fr="Disponible — Ouvert à toute proposition" data-en="Available — Open to all opportunities">Disponible — Ouvert à toute proposition</span>
-        </div>
+        <p class="hero-eyebrow" data-en="I'M MINKO" data-fr="JE SUIS MINKO">I'M MINKO</p>
 
-        <p class="hero-eyebrow" data-fr="BONJOUR, JE SUIS" data-en="HELLO, MY NAME IS">BONJOUR, JE SUIS</p>
-        <h1 class="hero-title">
-          <span class="name-line">MINNKO PLEHEU</span>
+        <h1 class="hero-title droplet-title" id="dropletTitle">
+          <span class="name-line">MINKO PLEHEU</span>
           <span class="name-line accent-text">SILINOU ENRICK</span>
           <span class="name-line">SCHNEIDER</span>
         </h1>
 
-        <p class="hero-role" data-fr="DÉVELOPPEUR FULL-STACK • MICROSERVICES & DEVOPS • DESIGNER UI/UX & BRANDING" data-en="FULL-STACK ENGINEER • MICROSERVICES & DEVOPS • UI/UX & BRAND DESIGNER">
-          DÉVELOPPEUR FULL-STACK • MICROSERVICES & DEVOPS • DESIGNER UI/UX & BRANDING
+        <p class="hero-role" data-en="FRONTEND • BACKEND • UI DESIGN • DEVOPS" data-fr="FRONTEND • BACKEND • DESIGN UI • DEVOPS">
+          FRONTEND • BACKEND • UI DESIGN • DEVOPS
         </p>
 
-        <p class="hero-lead" data-fr="Je conçois des architectures logicielles robustes, des applications web & mobiles fluides et des identités visuelles mémorables. Basé à Yaoundé, bilingue FR/EN." data-en="I engineer resilient software architectures, fluid web & mobile applications, and memorable brand identities. Based in Yaoundé, bilingual FR/EN.">
-          Je conçois des architectures logicielles robustes, des applications web & mobiles fluides et des identités visuelles mémorables. Basé à Yaoundé, bilingue FR/EN.
+        <p class="hero-lead" data-en="I design and build web & mobile applications, software architectures, and memorable visual identities. Based in Yaoundé." data-fr="Je conçois des applications web & mobiles, des architectures logicielles et des identités visuelles mémorables. Basé à Yaoundé.">
+          I design and build web & mobile applications, software architectures, and memorable visual identities. Based in Yaoundé.
         </p>
 
         <div class="hero-cta">
-          <a href="#projects" class="btn btn-gold" data-fr="Explorer mes projets" data-en="Explore Projects">Explorer mes projets</a>
-          <a href="assets/cv/CV-Enrick-Schneider-Minko.pdf" download class="btn btn-outline" data-fr="Télécharger mon CV (PDF)" data-en="Download CV (PDF)">Télécharger mon CV (PDF)</a>
+          <a href="#projects" class="btn btn-gold" data-en="Explore Projects" data-fr="Explorer mes projets">Explore Projects</a>
+          <a href="assets/cv/CV-Enrick-Schneider-Minko.pdf" download class="btn btn-outline btn-cv-short">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-en="My CV" data-fr="Mon CV">My CV</span>
+          </a>
         </div>
 
         <div class="hero-socials">
-          <a href="https://github.com/Enrickminko" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://github.com/Enrickminko" target="_blank" rel="noopener">GitHub</a>
           <span class="sep">/</span>
-          <a href="https://www.linkedin.com/in/enrick-minko-58b570258/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/enrick-minko-58b570258/" target="_blank" rel="noopener">LinkedIn</a>
           <span class="sep">/</span>
-          <a href="https://wa.me/237690415469?text=Bonjour%20Enrick%2C%20j'ai%20visit%C3%A9%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d'une%20opportunit%C3%A9." target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+          <a href="https://wa.me/237690415469?text=Hello%20Enrick%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity." target="_blank" rel="noopener">WhatsApp</a>
           <span class="sep">/</span>
-          <a href="mailto:enrickminko@gmail.com" aria-label="Email">enrickminko@gmail.com</a>
+          <a href="mailto:enrickminko@gmail.com">enrickminko@gmail.com</a>
         </div>
       </div>
     </div>
 
     <div class="scroll-indicator">
-      <span data-fr="DÉFILER" data-en="SCROLL">DÉFILER</span>
+      <span data-en="SCROLL" data-fr="DÉFILER">SCROLL</span>
       <div class="scroll-line"></div>
     </div>
   </section>
 
-  
+
   <section class="metrics-band">
     <div class="container metrics-grid">
       <div class="metric-item reveal">
         <div class="metric-value"><span class="counter" data-target="5">0</span>+</div>
-        <div class="metric-label" data-fr="Applications Majeures Livrées" data-en="Major Applications Shipped">Applications Majeures Livrées</div>
+        <div class="metric-label" data-en="Major Applications Shipped" data-fr="Applications Majeures Livrées">Major Applications Shipped</div>
       </div>
       <div class="metric-item reveal">
         <div class="metric-value"><span class="counter" data-target="7">0</span></div>
-        <div class="metric-label" data-fr="Certifications Google Coursera" data-en="Google Coursera Certificates">Certifications Google Coursera</div>
+        <div class="metric-label" data-en="Google Coursera Certificates" data-fr="Certifications Google Coursera">Google Coursera Certificates</div>
       </div>
       <div class="metric-item reveal">
         <div class="metric-value"><span class="counter" data-target="102">0</span>+</div>
-        <div class="metric-label" data-fr="Contributions GitHub" data-en="GitHub Contributions">Contributions GitHub</div>
+        <div class="metric-label" data-en="GitHub Contributions" data-fr="Contributions GitHub">GitHub Contributions</div>
       </div>
       <div class="metric-item reveal">
         <div class="metric-value"><span class="counter" data-target="100">0</span>%</div>
-        <div class="metric-label" data-fr="Bilingue Français & Anglais" data-en="Bilingual French & English">Bilingue Français & Anglais</div>
+        <div class="metric-label" data-en="Bilingual English & French" data-fr="Bilingue Anglais & Français">Bilingual English & French</div>
       </div>
     </div>
   </section>
@@ -138,33 +143,42 @@
   <section class="section" id="about">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-num">01.</span>
-        <h2 class="section-title" data-fr="À Propos & Expertise Technique" data-en="About & Technical Expertise">À Propos & Expertise Technique</h2>
+        <h2 class="section-title" data-en="About Me" data-fr="À Propos">About Me</h2>
       </div>
 
       <div class="about-grid">
         <div class="about-card reveal">
-          <h3 data-fr="Ingénierie rigoureuse, sensibilité visuelle." data-en="Rigorous engineering, visual precision.">Ingénierie rigoureuse, sensibilité visuelle.</h3>
-          <p data-fr="Étudiant en Génie Logiciel à The ICT University (Yaoundé) depuis 2022 et fort d'une expérience en entreprise chez Tech Fast, je combine la maîtrise du développement Back-End & Front-End, l'architecture Microservices et la création graphique." data-en="Software Engineering student at The ICT University (Yaoundé) since 2022 with industry experience at Tech Fast, I bridge Back-End & Front-End engineering, Microservices architecture, and graphic design.">
-            Étudiant en Génie Logiciel à The ICT University (Yaoundé) depuis 2022 et fort d'une expérience en entreprise chez Tech Fast, je combine la maîtrise du développement Back-End & Front-End, l'architecture Microservices et la création graphique.
-          </p>
-          <p data-fr="Certifié Google Project Management, j'aborde chaque projet avec une méthodologie Agile structurée : du cahier des charges jusqu'au déploiement Docker/Nginx et à la promotion digitale." data-en="Google Project Management certified, I approach every build with structured Agile methodology: from requirements to Docker/Nginx deployment and digital promotion.">
-            Certifié Google Project Management, j'aborde chaque projet avec une méthodologie Agile structurée : du cahier des charges jusqu'au déploiement Docker/Nginx et à la promotion digitale.
+          <p data-en="Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, and DevOps to turn ideas into shipped digital products." data-fr="Étudiant en Génie Logiciel à The ICT University (Yaoundé) avec une expérience en entreprise chez Tech Fast. Je combine Frontend, Backend, Microservices, Design UI et DevOps pour transformer des idées en produits digitaux complets.">
+            Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, and DevOps to turn ideas into shipped digital products.
           </p>
 
-          <div class="stack-tags">
-            <span>Python</span><span>Django</span><span>FastAPI</span><span>React</span>
-            <span>TypeScript</span><span>JavaScript</span><span>PHP</span><span>Flutter / Dart</span>
-            <span>Tailwind CSS</span><span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span>
-            <span>Docker</span><span>Nginx</span><span>Linux</span><span>Git</span>
+          
+          <div class="stack-marquee-wrap">
+            <div class="stack-marquee-track">
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/python/d4a017" alt="" />Python</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/django/d4a017" alt="" />Django</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/fastapi/d4a017" alt="" />FastAPI</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/react/d4a017" alt="" />React</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/typescript/d4a017" alt="" />TypeScript</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/javascript/d4a017" alt="" />JavaScript</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/php/d4a017" alt="" />PHP</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/flutter/d4a017" alt="" />Flutter</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/tailwindcss/d4a017" alt="" />Tailwind</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/postgresql/d4a017" alt="" />PostgreSQL</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/redis/d4a017" alt="" />Redis</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/rabbitmq/d4a017" alt="" />RabbitMQ</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/docker/d4a017" alt="" />Docker</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/nginx/d4a017" alt="" />Nginx</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/linux/d4a017" alt="" />Linux</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/git/d4a017" alt="" />Git</span>
+            </div>
           </div>
         </div>
 
-        
         <div class="skills-panel reveal" id="skillsPanel">
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="Développement Back-End (Python, Django, FastAPI, PHP)" data-en="Back-End Engineering (Python, Django, FastAPI, PHP)">Développement Back-End (Python, Django, FastAPI, PHP)</span>
+              <span data-en="Backend Engineering (Python, Django, FastAPI, PHP)" data-fr="Développement Backend (Python, Django, FastAPI, PHP)">Backend Engineering (Python, Django, FastAPI, PHP)</span>
               <span class="skill-pct">92%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
@@ -172,7 +186,7 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="Développement Front-End & Mobile (React, TS, Flutter)" data-en="Front-End & Mobile (React, TS, Flutter)">Développement Front-End & Mobile (React, TS, Flutter)</span>
+              <span data-en="Frontend & Mobile (React, TypeScript, Flutter)" data-fr="Frontend & Mobile (React, TypeScript, Flutter)">Frontend & Mobile (React, TypeScript, Flutter)</span>
               <span class="skill-pct">88%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
@@ -180,7 +194,7 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="Architectures Microservices & Bases de Données" data-en="Microservices Architectures & Databases">Architectures Microservices & Bases de Données</span>
+              <span data-en="Microservices & Databases" data-fr="Microservices & Bases de Données">Microservices & Databases</span>
               <span class="skill-pct">85%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
@@ -188,7 +202,7 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="Design UI/UX, Logos, Flyers & Promotion Digitale" data-en="UI/UX Design, Logos, Flyers & Digital Promo">Design UI/UX, Logos, Flyers & Promotion Digitale</span>
+              <span data-en="UI Design, Logos & Flyers" data-fr="Design UI, Logos & Flyers">UI Design, Logos & Flyers</span>
               <span class="skill-pct">90%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
@@ -196,7 +210,7 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="DevOps & Infrastructure (Docker, Nginx, Linux, CI/CD)" data-en="DevOps & Infrastructure (Docker, Nginx, Linux, CI/CD)">DevOps & Infrastructure (Docker, Nginx, Linux, CI/CD)</span>
+              <span data-en="DevOps & Infrastructure (Docker, Nginx, Linux)" data-fr="DevOps & Infrastructure (Docker, Nginx, Linux)">DevOps & Infrastructure (Docker, Nginx, Linux)</span>
               <span class="skill-pct">76%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="76"></div></div>
@@ -204,7 +218,7 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-fr="Gestion de Projet Agile (Certifié Google)" data-en="Agile Project Management (Google Certified)">Gestion de Projet Agile (Certifié Google)</span>
+              <span data-en="Project Management (Google Certified)" data-fr="Gestion de Projet (Certifié Google)">Project Management (Google Certified)</span>
               <span class="skill-pct">94%</span>
             </div>
             <div class="skill-track"><div class="skill-fill" data-width="94"></div></div>
@@ -215,45 +229,86 @@
   </section>
 
 
+  <section class="section" id="description">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title" data-en="Description" data-fr="Description">Description</h2>
+      </div>
+
+      <div class="description-grid reveal">
+        <div class="desc-item">
+          <span class="desc-label" data-en="Full Name" data-fr="Nom Complet">Full Name</span>
+          <strong>Minko Pleheu Silinou Enrick Schneider</strong>
+        </div>
+        <div class="desc-item">
+          <span class="desc-label" data-en="Role" data-fr="Rôle">Role</span>
+          <strong data-en="Frontend, Backend, UI Design & DevOps" data-fr="Frontend, Backend, Design UI & DevOps">Frontend, Backend, UI Design & DevOps</strong>
+        </div>
+        <div class="desc-item">
+          <span class="desc-label" data-en="Location" data-fr="Localisation">Location</span>
+          <strong>Yaoundé, Cameroon</strong>
+        </div>
+        <div class="desc-item">
+          <span class="desc-label" data-en="Email" data-fr="E-mail">Email</span>
+          <strong><a href="mailto:enrickminko@gmail.com">enrickminko@gmail.com</a></strong>
+        </div>
+        <div class="desc-item">
+          <span class="desc-label" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp">Phone / WhatsApp</span>
+          <strong><a href="https://wa.me/237690415469" target="_blank" rel="noopener">+237 690 41 54 69</a></strong>
+        </div>
+        <div class="desc-item">
+          <span class="desc-label" data-en="Availability" data-fr="Disponibilité">Availability</span>
+          <strong class="desc-status">
+            <span class="status-dot"></span>
+            <span data-en="Available — Open to opportunities" data-fr="Disponible — Ouvert aux opportunités">Available — Open to opportunities</span>
+          </strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
   <section class="section" id="services">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-num">02.</span>
-        <h2 class="section-title" data-fr="Services & Domaines d'Intervention" data-en="Services & Capabilities">Services & Domaines d'Intervention</h2>
+        <h2 class="section-title" data-en="Services" data-fr="Services">Services</h2>
       </div>
 
-      <div class="bento-grid">
-        <article class="bento-card bento-large reveal">
-          <span class="bento-index">01</span>
-          <h3 data-fr="Développement Web & Mobile Sur-Mesure" data-en="Custom Web & Mobile Development">Développement Web & Mobile Sur-Mesure</h3>
-          <p data-fr="Conception intégrale d'applications métiers, plateformes SaaS et applications mobiles Flutter/Dart, avec un code propre, sécurisé et optimisé pour la performance." data-en="End-to-end engineering of business applications, SaaS platforms, and Flutter/Dart mobile apps with clean, secure, high-performance code.">
-            Conception intégrale d'applications métiers, plateformes SaaS et applications mobiles Flutter/Dart, avec un code propre, sécurisé et optimisé pour la performance.
-          </p>
-        </article>
+      <div class="services-wheel-stage reveal" id="servicesWheel">
+        <div class="wheel-center">
+          <span>MSES</span>
+          <small data-en="SERVICES" data-fr="SERVICES">SERVICES</small>
+        </div>
 
-        <article class="bento-card reveal">
-          <span class="bento-index">02</span>
-          <h3 data-fr="Architecture Microservices & DevOps" data-en="Microservices & DevOps">Architecture Microservices & DevOps</h3>
-          <p data-fr="Découpage de monolithes en services distribués, intégration RabbitMQ/Redis, conteneurisation Docker et déploiement Nginx sur Linux." data-en="Refactoring monoliths into distributed services, RabbitMQ/Redis integration, Docker containerization, and Nginx deployment on Linux.">
-            Découpage de monolithes en services distribués, intégration RabbitMQ/Redis, conteneurisation Docker et déploiement Nginx sur Linux.
-          </p>
-        </article>
+        <div class="wheel-orbit">
+          <article class="wheel-card" style="--i:0;">
+            <h3 data-en="Web & Mobile Apps" data-fr="Apps Web & Mobiles">Web & Mobile Apps</h3>
+            <p data-en="Custom SaaS platforms, business apps, and Flutter/Dart mobile applications." data-fr="Plateformes SaaS, applications métiers et mobiles Flutter/Dart sur-mesure.">
+              Custom SaaS platforms, business apps, and Flutter/Dart mobile applications.
+            </p>
+          </article>
 
-        <article class="bento-card reveal">
-          <span class="bento-index">03</span>
-          <h3 data-fr="UI/UX, Logos, Flyers & Promotion" data-en="UI/UX, Logos, Flyers & Promo">UI/UX, Logos, Flyers & Promotion</h3>
-          <p data-fr="Création d'interfaces modernes, logos de marque, flyers publicitaires, brochures animées et vidéos promotionnelles pour propulser vos produits." data-en="Modern interfaces, brand logos, advertising flyers, animated brochures, and promotional videos to launch your products.">
-            Création d'interfaces modernes, logos de marque, flyers publicitaires, brochures animées et vidéos promotionnelles pour propulser vos produits.
-          </p>
-        </article>
+          <article class="wheel-card" style="--i:1;">
+            <h3 data-en="Microservices & DevOps" data-fr="Microservices & DevOps">Microservices & DevOps</h3>
+            <p data-en="Distributed architectures, RabbitMQ/Redis, Docker containers, and Nginx." data-fr="Architectures distribuées, RabbitMQ/Redis, conteneurs Docker et Nginx.">
+              Distributed architectures, RabbitMQ/Redis, Docker containers, and Nginx.
+            </p>
+          </article>
 
-        <article class="bento-card bento-large reveal">
-          <span class="bento-index">04</span>
-          <h3 data-fr="Pilotage & Gestion de Projet Agile" data-en="Agile Project Management">Pilotage & Gestion de Projet Agile</h3>
-          <p data-fr="Cadrage, planification, gestion des risques et exécution de projets digitaux selon les standards Google Project Management, en français comme en anglais." data-en="Scoping, planning, risk management, and digital project execution following Google Project Management standards, in both French and English.">
-            Cadrage, planification, gestion des risques et exécution de projets digitaux selon les standards Google Project Management, en français comme en anglais.
-          </p>
-        </article>
+          <article class="wheel-card" style="--i:2;">
+            <h3 data-en="UI Design & Branding" data-fr="Design UI & Branding">UI Design & Branding</h3>
+            <p data-en="Modern interfaces, brand logos, flyers, and animated promotional assets." data-fr="Interfaces modernes, logos de marque, flyers et visuels promotionnels.">
+              Modern interfaces, brand logos, flyers, and animated promotional assets.
+            </p>
+          </article>
+
+          <article class="wheel-card" style="--i:3;">
+            <h3 data-en="Project Management" data-fr="Gestion de Projet">Project Management</h3>
+            <p data-en="Scoping, planning, and structured execution following Google standards." data-fr="Cadrage, planification et exécution structurée selon les standards Google.">
+              Scoping, planning, and structured execution following Google standards.
+            </p>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -261,112 +316,79 @@
   
   <section class="section projects-section" id="projects">
     <div class="container">
-      <div class="section-header-row reveal">
-        <div>
-          <span class="section-num">03.</span>
-          <h2 class="section-title" data-fr="Projets Sélectionnés" data-en="Selected Engineering Work">Projets Sélectionnés</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="ctrl-btn" id="projPrev" aria-label="Projet précédent">&#8592;</button>
-          <button class="ctrl-btn" id="projNext" aria-label="Projet suivant">&#8594;</button>
-        </div>
+      <div class="section-header reveal">
+        <h2 class="section-title" data-en="Projects" data-fr="Projets">Projects</h2>
       </div>
-      <p class="section-hint reveal" data-fr="Les démonstrations vidéo défilent en direct. Cliquez sur « Voir plus » pour ouvrir l'étude de cas complète et la capture haute définition." data-en="Live video demos play automatically. Click 'View Case Study' to inspect the full architecture and high-resolution screenshot.">
-        Les démonstrations vidéo défilent en direct. Cliquez sur « Voir plus » pour ouvrir l'étude de cas complète et la capture haute définition.
-      </p>
+ 
     </div>
 
-    
-    <div class="projects-track-wrapper" id="projectsTrack">
-      
-      <article class="project-slide" data-project="globetrotter">
-        <div class="project-media">
-          <video src="assets/projets/1-globetrotter.mp4" poster="assets/projets/1-globetrotter.png" autoplay muted loop playsinline></video>
-          <span class="project-badge">01 / MICROSERVICES</span>
-        </div>
-        <div class="project-body">
-          <h3>GlobeTrotter Microservice</h3>
-          <p data-fr="Système distribué de recommandation de voyage refactorisé depuis un monolithe vers une architecture microservices évolutive." data-en="Distributed travel recommendation system refactored from a monolith into a scalable microservices architecture.">
-            Système distribué de recommandation de voyage refactorisé depuis un monolithe vers une architecture microservices évolutive.
-          </p>
-          <div class="project-tech">
-            <span>Microservices</span><span>Python</span><span>Docker</span><span>REST API</span>
+    <div class="projects-marquee-container">
+      <div class="projects-marquee-track" id="projectsMarquee">
+        <article class="project-slide diamond-card" data-project="globetrotter">
+          <div class="project-media">
+            <video src="assets/projets/1-globetrotter.mp4" poster="assets/projets/1-globetrotter.png" autoplay muted loop playsinline></video>
           </div>
-          <button class="btn btn-gold open-case-btn" data-project="globetrotter" data-fr="Voir plus" data-en="View Case Study">Voir plus</button>
-        </div>
-      </article>
+          <div class="project-body">
+            <h3>GlobeTrotter Microservice</h3>
+            <div class="project-tech">
+              <span>Python</span><span>Docker</span><span>Microservices</span>
+            </div>
+            <button class="btn btn-gold open-case-btn" data-project="globetrotter" data-en="View More" data-fr="Voir plus">View More</button>
+          </div>
+        </article>
 
-      
-      <article class="project-slide" data-project="schoolink">
-        <div class="project-media">
-          <video src="assets/projets/2-schoolink.mp4" poster="assets/projets/2-schoolink.png" autoplay muted loop playsinline></video>
-          <span class="project-badge">02 / MOBILE APP</span>
-        </div>
-        <div class="project-body">
-          <h3>Schoolink</h3>
-          <p data-fr="Application mobile permettant aux étudiants de comparer depuis chez eux les universités locales, leurs formations, tarifs et critères d'admission." data-en="Mobile application allowing students to compare local universities, academic programs, tuition fees, and admission criteria from home.">
-            Application mobile permettant aux étudiants de comparer depuis chez eux les universités locales, leurs formations, tarifs et critères d'admission.
-          </p>
-          <div class="project-tech">
-            <span>Flutter</span><span>Dart</span><span>Mobile UI/UX</span><span>API</span>
+        <article class="project-slide diamond-card" data-project="schoolink">
+          <div class="project-media">
+            <video src="assets/projets/2-schoolink.mp4" poster="assets/projets/2-schoolink.png" autoplay muted loop playsinline></video>
           </div>
-          <button class="btn btn-gold open-case-btn" data-project="schoolink" data-fr="Voir plus" data-en="View Case Study">Voir plus</button>
-        </div>
-      </article>
+          <div class="project-body">
+            <h3>Schoolink</h3>
+            <div class="project-tech">
+              <span>Flutter</span><span>Dart</span><span>API</span>
+            </div>
+            <button class="btn btn-gold open-case-btn" data-project="schoolink" data-en="View More" data-fr="Voir plus">View More</button>
+          </div>
+        </article>
 
-      
-      <article class="project-slide" data-project="thesispulse">
-        <div class="project-media">
-          <video src="assets/projets/3-thesispulse.mp4" poster="assets/projets/3-thesispulse.png" autoplay muted loop playsinline></video>
-          <span class="project-badge">03 / AI & WEB</span>
-        </div>
-        <div class="project-body">
-          <h3>ThesisPulse</h3>
-          <p data-fr="Plateforme intelligente de gestion et de suivi des Projets de Fin d'Études (PFE) intégrant une couche d'analyse automatisée." data-en="Intelligent platform for managing and tracking Final Year Projects (PFE) featuring automated analysis workflows.">
-            Plateforme intelligente de gestion et de suivi des Projets de Fin d'Études (PFE) intégrant une couche d'analyse automatisée.
-          </p>
-          <div class="project-tech">
-            <span>Python</span><span>FastAPI / Django</span><span>React</span><span>PostgreSQL</span>
+        <article class="project-slide diamond-card" data-project="thesispulse">
+          <div class="project-media">
+            <video src="assets/projets/3-thesispulse.mp4" poster="assets/projets/3-thesispulse.png" autoplay muted loop playsinline></video>
           </div>
-          <button class="btn btn-gold open-case-btn" data-project="thesispulse" data-fr="Voir plus" data-en="View Case Study">Voir plus</button>
-        </div>
-      </article>
+          <div class="project-body">
+            <h3>ThesisPulse</h3>
+            <div class="project-tech">
+              <span>Python</span><span>React</span><span>PostgreSQL</span>
+            </div>
+            <button class="btn btn-gold open-case-btn" data-project="thesispulse" data-en="View More" data-fr="Voir plus">View More</button>
+          </div>
+        </article>
 
-      
-      <article class="project-slide" data-project="lgdb">
-        <div class="project-media">
-          <video src="assets/projets/4-lgdb.mp4" poster="assets/projets/4-lgdb.png" autoplay muted loop playsinline></video>
-          <span class="project-badge">04 / GESTION MÉTIER</span>
-        </div>
-        <div class="project-body">
-          <h3>LGDB</h3>
-          <p data-fr="Application complète de gestion opérationnelle pour dépôt de boissons : suivi des stocks, facturation, ventes et tableaux de bord." data-en="End-to-end operational management application for a beverage depot: inventory tracking, billing, sales, and analytics dashboards.">
-            Application complète de gestion opérationnelle pour dépôt de boissons : suivi des stocks, facturation, ventes et tableaux de bord.
-          </p>
-          <div class="project-tech">
-            <span>Full-Stack Web</span><span>PostgreSQL</span><span>Dashboard UI</span>
+        <article class="project-slide diamond-card" data-project="lgdb">
+          <div class="project-media">
+            <video src="assets/projets/4-lgdb.mp4" poster="assets/projets/4-lgdb.png" autoplay muted loop playsinline></video>
           </div>
-          <button class="btn btn-gold open-case-btn" data-project="lgdb" data-fr="Voir plus" data-en="View Case Study">Voir plus</button>
-        </div>
-      </article>
+          <div class="project-body">
+            <h3>LGDB</h3>
+            <div class="project-tech">
+              <span>Web App</span><span>PostgreSQL</span><span>Dashboard</span>
+            </div>
+            <button class="btn btn-gold open-case-btn" data-project="lgdb" data-en="View More" data-fr="Voir plus">View More</button>
+          </div>
+        </article>
 
-      
-      <article class="project-slide" data-project="eventbook">
-        <div class="project-media">
-          <video src="assets/projets/5-eventbook.mp4" poster="assets/projets/5-eventbook.png" autoplay muted loop playsinline></video>
-          <span class="project-badge">05 / WEB PLATFORM</span>
-        </div>
-        <div class="project-body">
-          <h3>Eventbook</h3>
-          <p data-fr="Application web dédiée à la création, la planification, la billetterie et la gestion centralisée d'événements." data-en="Web application dedicated to creating, scheduling, ticketing, and centrally managing events.">
-            Application web dédiée à la création, la planification, la billetterie et la gestion centralisée d'événements.
-          </p>
-          <div class="project-tech">
-            <span>PHP</span><span>HTML / CSS</span><span>JavaScript</span><span>MySQL</span>
+        <article class="project-slide diamond-card" data-project="eventbook">
+          <div class="project-media">
+            <video src="assets/projets/5-eventbook.mp4" poster="assets/projets/5-eventbook.png" autoplay muted loop playsinline></video>
           </div>
-          <button class="btn btn-gold open-case-btn" data-project="eventbook" data-fr="Voir plus" data-en="View Case Study">Voir plus</button>
-        </div>
-      </article>
+          <div class="project-body">
+            <h3>Eventbook</h3>
+            <div class="project-tech">
+              <span>PHP</span><span>JavaScript</span><span>MySQL</span>
+            </div>
+            <button class="btn btn-gold open-case-btn" data-project="eventbook" data-en="View More" data-fr="Voir plus">View More</button>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -374,50 +396,49 @@
   <section class="section" id="studio">
     <div class="container">
       <div class="section-header-row reveal">
-        <div>
-          <span class="section-num">04.</span>
-          <h2 class="section-title" data-fr="Studio Créatif — Logos, Flyers & Promo" data-en="Creative Studio — Logos, Flyers & Promo">Studio Créatif — Logos, Flyers & Promo</h2>
-        </div>
+        <h2 class="section-title" data-en="Logos & Flyers" data-fr="Logos & Flyers">Logos & Flyers</h2>
         <div class="studio-filters">
-          <button class="filter-btn active" data-filter="all" data-fr="Tout" data-en="All">Tout</button>
-          <button class="filter-btn" data-filter="logo" data-fr="Logos" data-en="Logos">Logos</button>
-          <button class="filter-btn" data-filter="flyer" data-fr="Flyers" data-en="Flyers">Flyers</button>
-          <button class="filter-btn" data-filter="video" data-fr="Brochure & Promo" data-en="Brochure & Promo">Brochure & Promo</button>
+          <button class="filter-btn active" data-filter="all" data-en="All" data-fr="Tout">All</button>
+          <button class="filter-btn" data-filter="logo" data-en="Logos" data-fr="Logos">Logos</button>
+          <button class="filter-btn" data-filter="flyer" data-en="Flyers" data-fr="Flyers">Flyers</button>
+          <button class="filter-btn" data-filter="video" data-en="Motion" data-fr="Motion">Motion</button>
         </div>
       </div>
+    </div>
 
-      <div class="studio-grid">
-        <div class="studio-card reveal" data-cat="logo">
+    <div class="studio-marquee-container">
+      <div class="studio-marquee-track" id="studioMarquee">
+        <div class="studio-card" data-cat="logo">
           <img src="assets/design/logo-1.jpg" alt="Logo Connect to Your Heritage" loading="lazy" />
-          <div class="studio-overlay"><span>Logo — Connect to Your Heritage</span></div>
+          <div class="studio-overlay"><span>Connect to Your Heritage</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="logo">
+        <div class="studio-card" data-cat="logo">
           <img src="assets/design/logo-2.png" alt="Logo LP Shopping Libreville" loading="lazy" />
-          <div class="studio-overlay"><span>Logo — LP Shopping Libreville</span></div>
+          <div class="studio-overlay"><span>LP Shopping Libreville</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="flyer">
+        <div class="studio-card" data-cat="flyer">
           <img src="assets/design/flyer-1.png" alt="Flyer LP Shopping" loading="lazy" />
-          <div class="studio-overlay"><span>Flyer Commercial — LP Shopping</span></div>
+          <div class="studio-overlay"><span>LP Shopping</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="flyer">
-          <img src="assets/design/flyer-2.png" alt="Flyer Promotionnel 2" loading="lazy" />
-          <div class="studio-overlay"><span>Flyer Événementiel</span></div>
+        <div class="studio-card" data-cat="flyer">
+          <img src="assets/design/flyer-2.png" alt="Event Flyer" loading="lazy" />
+          <div class="studio-overlay"><span>Event Flyer</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="flyer">
-          <img src="assets/design/flyer-3.png" alt="Flyer Promotionnel 3" loading="lazy" />
-          <div class="studio-overlay"><span>Flyer Communication Digitale</span></div>
+        <div class="studio-card" data-cat="flyer">
+          <img src="assets/design/flyer-3.png" alt="Digital Flyer" loading="lazy" />
+          <div class="studio-overlay"><span>Digital Campaign</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="flyer">
-          <img src="assets/design/flyer-4.png" alt="Flyer Agro-Industrie" loading="lazy" />
-          <div class="studio-overlay"><span>Flyer Production Agricole</span></div>
+        <div class="studio-card" data-cat="flyer">
+          <img src="assets/design/flyer-4.png" alt="Agro Flyer" loading="lazy" />
+          <div class="studio-overlay"><span>Agro Production</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="video">
+        <div class="studio-card" data-cat="video">
           <video src="assets/design/brochure.mp4" autoplay muted loop playsinline></video>
-          <div class="studio-overlay"><span>Brochure d'Entreprise Animée</span></div>
+          <div class="studio-overlay"><span>Animated Brochure</span></div>
         </div>
-        <div class="studio-card reveal" data-cat="video">
+        <div class="studio-card" data-cat="video">
           <video src="assets/design/promo-video.mp4" autoplay muted loop playsinline></video>
-          <div class="studio-overlay"><span>Vidéo Promotionnelle & Motion</span></div>
+          <div class="studio-overlay"><span>Promo Motion</span></div>
         </div>
       </div>
     </div>
@@ -427,37 +448,32 @@
   <section class="section" id="workflow">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-num">05.</span>
-        <h2 class="section-title" data-fr="Ma Méthode de Travail Agile" data-en="My Agile Workflow">Ma Méthode de Travail Agile</h2>
+        <h2 class="section-title" data-en="Workflow" data-fr="Méthode de Travail">Workflow</h2>
       </div>
 
       <div class="workflow-grid">
         <div class="workflow-step reveal">
-          <span class="step-num">01</span>
-          <h3 data-fr="Découverte & Cadrage" data-en="Discovery & Scoping">Découverte & Cadrage</h3>
-          <p data-fr="Analyse précise de vos besoins, rédaction du cahier des charges et choix de l'architecture technique." data-en="In-depth requirements analysis, project charter definition, and technical architecture selection.">
-            Analyse précise de vos besoins, rédaction du cahier des charges et choix de l'architecture technique.
+          <h3 data-en="Discovery" data-fr="Découverte">Discovery</h3>
+          <p data-en="Requirements analysis, project scope, and technical architecture." data-fr="Analyse des besoins, cadrage du projet et architecture technique.">
+            Requirements analysis, project scope, and technical architecture.
           </p>
         </div>
         <div class="workflow-step reveal">
-          <span class="step-num">02</span>
-          <h3 data-fr="Design UI/UX & Identité" data-en="UI/UX & Brand Design">Design UI/UX & Identité</h3>
-          <p data-fr="Conception des maquettes interactives, du système de design et des visuels de marque." data-en="Interactive wireframes, design systems, and brand identity assets.">
-            Conception des maquettes interactives, du système de design et des visuels de marque.
+          <h3 data-en="Design" data-fr="Design">Design</h3>
+          <p data-en="Interactive wireframes, UI systems, and visual identity." data-fr="Maquettes interactives, système UI et identité visuelle.">
+            Interactive wireframes, UI systems, and visual identity.
           </p>
         </div>
         <div class="workflow-step reveal">
-          <span class="step-num">03</span>
-          <h3 data-fr="Développement & Tests" data-en="Engineering & QA">Développement & Tests</h3>
-          <p data-fr="Itérations rapides Front-End & Back-End, intégration des APIs et validation continue." data-en="Fast Front-End & Back-End sprints, API integration, and continuous testing.">
-            Itérations rapides Front-End & Back-End, intégration des APIs et validation continue.
+          <h3 data-en="Development" data-fr="Développement">Development</h3>
+          <p data-en="Frontend & Backend engineering, APIs, and database integration." data-fr="Développement Frontend & Backend, APIs et bases de données.">
+            Frontend & Backend engineering, APIs, and database integration.
           </p>
         </div>
         <div class="workflow-step reveal">
-          <span class="step-num">04</span>
-          <h3 data-fr="Déploiement & Promotion" data-en="Deployment & Launch">Déploiement & Promotion</h3>
-          <p data-fr="Mise en production sécurisée (Docker/Nginx), support et création des supports promotionnels." data-en="Secure production deployment (Docker/Nginx), ongoing support, and promotional launch assets.">
-            Mise en production sécurisée (Docker/Nginx), support et création des supports promotionnels.
+          <h3 data-en="Deployment" data-fr="Déploiement">Deployment</h3>
+          <p data-en="Secure production launch with Docker, Nginx, and cloud hosting." data-fr="Mise en production sécurisée avec Docker, Nginx et hébergement.">
+            Secure production launch with Docker, Nginx, and cloud hosting.
           </p>
         </div>
       </div>
@@ -468,48 +484,47 @@
   <section class="section" id="experience">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-num">06.</span>
-        <h2 class="section-title" data-fr="Parcours, Expérience & Retours" data-en="Background, Experience & Feedback">Parcours, Expérience & Retours</h2>
+        <h2 class="section-title" data-en="Experience & Background" data-fr="Parcours & Expérience">Experience & Background</h2>
       </div>
 
       <div class="timeline-testimonial-grid">
         <div class="timeline reveal">
           <div class="timeline-item">
-            <span class="timeline-date" data-fr="Stage Professionnel" data-en="Internship">Stage Professionnel</span>
-            <h3>Tech Fast — Développeur Full-Stack</h3>
-            <p data-fr="Conception et développement d'interfaces web et d'APIs métiers, collaboration en équipe Agile et déploiement d'applications." data-en="Design and development of web interfaces and business APIs, Agile team collaboration, and application deployment.">
-              Conception et développement d'interfaces web et d'APIs métiers, collaboration en équipe Agile et déploiement d'applications.
+            <span class="timeline-date" data-en="Internship" data-fr="Stage Professionnel">Internship</span>
+            <h3>Tech Fast — Software Developer</h3>
+            <p data-en="Design and development of web interfaces and business APIs, team collaboration, and application deployment." data-fr="Conception et développement d'interfaces web et d'APIs métiers, travail en équipe et déploiement d'applications.">
+              Design and development of web interfaces and business APIs, team collaboration, and application deployment.
             </p>
           </div>
           <div class="timeline-item">
-            <span class="timeline-date" data-fr="2022 — Présent" data-en="2022 — Present">2022 — Présent</span>
+            <span class="timeline-date" data-en="2022 — Present" data-fr="2022 — Présent">2022 — Present</span>
             <h3>The ICT University (Yaoundé)</h3>
-            <p data-fr="Formation en Génie Logiciel, Architectures Distribuées (Microservices), Développement Web & Mobile et Gestion de Projets." data-en="Software Engineering degree focusing on Distributed Architectures (Microservices), Web & Mobile Development, and Project Management.">
-              Formation en Génie Logiciel, Architectures Distribuées (Microservices), Développement Web & Mobile et Gestion de Projets.
+            <p data-en="Software Engineering degree focusing on Distributed Architectures, Web & Mobile Development, and Project Management." data-fr="Formation en Génie Logiciel, Architectures Distribuées, Développement Web & Mobile et Gestion de Projets.">
+              Software Engineering degree focusing on Distributed Architectures, Web & Mobile Development, and Project Management.
             </p>
           </div>
           <div class="timeline-item">
             <span class="timeline-date">2021</span>
-            <h3 data-fr="Obtention du Baccalauréat" data-en="High School Diploma (Baccalauréat)">Obtention du Baccalauréat</h3>
-            <p data-fr="Fondations scientifiques solides orientées vers l'informatique et l'ingénierie." data-en="Strong scientific foundation leading into computer science and software engineering.">
-              Fondations scientifiques solides orientées vers l'informatique et l'ingénierie.
+            <h3 data-en="High School Diploma (Baccalauréat)" data-fr="Obtention du Baccalauréat">High School Diploma (Baccalauréat)</h3>
+            <p data-en="Scientific foundation leading into computer science and software engineering." data-fr="Fondations scientifiques orientées vers l'informatique et l'ingénierie.">
+              Scientific foundation leading into computer science and software engineering.
             </p>
           </div>
         </div>
 
         <div class="testimonials-col reveal">
           <blockquote class="testimonial-card">
-            <p data-fr="« Enrick allie une vraie rigueur sur l'architecture Back-End à un sens du détail rare sur le design et l'expérience utilisateur. Il livre vite et proprement. »" data-en="“Enrick combines strong Back-End architectural rigor with a rare eye for design and user experience. He delivers fast and cleanly.”">
-              « Enrick allie une vraie rigueur sur l'architecture Back-End à un sens du détail rare sur le design et l'expérience utilisateur. Il livre vite et proprement. »
+            <p data-en="“Enrick combines strong Backend architectural rigor with a rare eye for design and user experience. He delivers fast and cleanly.”" data-fr="« Enrick allie une vraie rigueur sur l'architecture Backend à un sens du détail rare sur le design et l'expérience utilisateur. Il livre vite et proprement. »">
+              “Enrick combines strong Backend architectural rigor with a rare eye for design and user experience. He delivers fast and cleanly.”
             </p>
-            <footer>— Encadrement Technique, <span>Tech Fast</span></footer>
+            <footer>— Technical Lead, <span>Tech Fast</span></footer>
           </blockquote>
 
           <blockquote class="testimonial-card">
-            <p data-fr="« De l'identité visuelle jusqu'aux supports promotionnels, son travail a immédiatement donné une image professionnelle et crédible à notre marque. »" data-en="“From visual identity to promotional assets, his work immediately gave our brand a credible, high-end presence.”">
-              « De l'identité visuelle jusqu'aux supports promotionnels, son travail a immédiatement donné une image professionnelle et crédible à notre marque. »
+            <p data-en="“From visual identity to promotional assets, his work immediately gave our brand a credible, high-end presence.”" data-fr="« De l'identité visuelle jusqu'aux supports promotionnels, son travail a immédiatement donné une image professionnelle et crédible à notre marque. »">
+              “From visual identity to promotional assets, his work immediately gave our brand a credible, high-end presence.”
             </p>
-            <footer>— Client Branding & Design, <span>LP Shopping Libreville</span></footer>
+            <footer>— Branding Client, <span>LP Shopping Libreville</span></footer>
           </blockquote>
         </div>
       </div>
@@ -520,30 +535,27 @@
   <section class="section certs-section" id="certifications">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-num">07.</span>
-        <h2 class="section-title" data-fr="Certifications Vérifiées Google" data-en="Verified Google Certifications">Certifications Vérifiées Google</h2>
+        <h2 class="section-title" data-en="Verified Google Certifications" data-fr="Certifications Vérifiées Google">Verified Google Certifications</h2>
       </div>
 
-      
       <div class="cert-featured reveal">
         <div class="cert-featured-badge">GOOGLE PROFESSIONAL CERTIFICATE • 7 COURSES</div>
         <h3>Google Project Management Professional Certificate</h3>
-        <p data-fr="Programme complet délivré par Google via Coursera couvrant l'initiation, la planification, l'exécution, la gestion Agile et l'application en conditions réelles." data-en="Complete 7-course program authorized by Google via Coursera covering initiation, planning, execution, Agile management, and real-world capstone delivery.">
-          Programme complet délivré par Google via Coursera couvrant l'initiation, la planification, l'exécution, la gestion Agile et l'application en conditions réelles.
+        <p data-en="Complete 7-course program authorized by Google via Coursera covering initiation, planning, execution, Agile management, and real-world capstone delivery." data-fr="Programme complet délivré par Google via Coursera couvrant l'initiation, la planification, l'exécution, la gestion Agile et l'application en conditions réelles.">
+          Complete 7-course program authorized by Google via Coursera covering initiation, planning, execution, Agile management, and real-world capstone delivery.
         </p>
         <div class="cert-meta-row">
           <span>ID: PULNLPQ049V4</span>
           <span>Nov 27, 2026</span>
-          <a href="assets/certifications/certif-0-google-pm-pro.pdf" target="_blank" class="btn btn-gold btn-sm" data-fr="Voir le PDF" data-en="View PDF">Voir le PDF</a>
-          <a href="https://coursera.org/verify/professional-cert/PULNLPQ049V4" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-fr="Vérifier sur Coursera" data-en="Verify on Coursera">Vérifier sur Coursera</a>
+          <a href="assets/certifications/certif-0-google-pm-pro.pdf" target="_blank" class="btn btn-gold btn-sm" data-en="View PDF" data-fr="Voir le PDF">View PDF</a>
+          <a href="https://coursera.org/verify/professional-cert/PULNLPQ049V4" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-en="Verify on Coursera" data-fr="Vérifier sur Coursera">Verify on Coursera</a>
         </div>
       </div>
     </div>
 
-    
     <div class="marquee-container">
       <div class="marquee-track" id="certMarquee">
-        <!-- Carte 1 -->
+   
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Agile Project Management</h4>
@@ -552,8 +564,9 @@
             <a href="assets/certifications/certif-1-agile.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/AFPQEY268HRO" target="_blank" rel="noopener">Verify</a>
           </div>
+ 
         </div>
-        
+ 
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Execution: Running the Project</h4>
@@ -562,8 +575,9 @@
             <a href="assets/certifications/certif-2-execution.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/AAP5PXDB3WUF" target="_blank" rel="noopener">Verify</a>
           </div>
+     
         </div>
-        <!-- Carte 3 -->
+    
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Planning: Putting It All Together</h4>
@@ -572,8 +586,9 @@
             <a href="assets/certifications/certif-3-planning.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/YUWI3NICBLGX" target="_blank" rel="noopener">Verify</a>
           </div>
+     
         </div>
-        <!-- Carte 4 -->
+    
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Initiation: Starting a Successful Project</h4>
@@ -581,9 +596,10 @@
           <div class="cert-links">
             <a href="assets/certifications/certif-4-initiation.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/BLW32B5IT3WP" target="_blank" rel="noopener">Verify</a>
+    
           </div>
         </div>
-        <!-- Carte 5 -->
+     
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Foundations of Project Management</h4>
@@ -593,7 +609,7 @@
             <a href="https://coursera.org/verify/REY7I92LUAXZ" target="_blank" rel="noopener">Verify</a>
           </div>
         </div>
-        
+    
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Accelerate Your Job Search with AI</h4>
@@ -607,19 +623,29 @@
     </div>
   </section>
 
-  <!-- 10. CONTACT & PIED DE PAGE -->
+  
   <section class="section contact-section" id="contact">
     <div class="container contact-box reveal">
-      <span class="section-num">08.</span>
-      <h2 class="contact-title" data-fr="Prêt à bâtir votre prochain projet ?" data-en="Ready to build your next project?">Prêt à bâtir votre prochain projet ?</h2>
-      <p class="contact-sub" data-fr="Ouvert aux opportunités CDI, CDD, stages et missions freelance en développement Full-Stack, UI/UX et Branding." data-en="Open to full-time roles, internships, and freelance missions in Full-Stack Engineering, UI/UX, and Branding.">
-        Ouvert aux opportunités CDI, CDD, stages et missions freelance en développement Full-Stack, UI/UX et Branding.
+      <h2 class="contact-title" data-en="Ready to build your next project?" data-fr="Prêt à bâtir votre prochain projet ?">Ready to build your next project?</h2>
+      <p class="contact-sub" data-en="Open to full-time roles, internships, and freelance missions." data-fr="Ouvert aux opportunités CDI, stages et missions freelance.">
+        Open to full-time roles, internships, and freelance missions.
       </p>
 
-      <div class="contact-actions">
-        <a href="https://wa.me/237690415469?text=Bonjour%20Enrick%2C%20j'ai%20visit%C3%A9%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d'une%20opportunit%C3%A9." target="_blank" rel="noopener" class="btn btn-gold" data-fr="Écrire sur WhatsApp (+237 690 41 54 69)" data-en="Message on WhatsApp (+237 690 41 54 69)">Écrire sur WhatsApp (+237 690 41 54 69)</a>
-        <button class="btn btn-outline" id="copyEmailBtn" data-email="enrickminko@gmail.com" data-fr="Copier : enrickminko@gmail.com" data-en="Copy: enrickminko@gmail.com">Copier : enrickminko@gmail.com</button>
-        <a href="assets/cv/CV-Enrick-Schneider-Minko.pdf" download class="btn btn-outline" data-fr="Télécharger mon CV" data-en="Download CV">Télécharger mon CV</a>
+      <div class="contact-bars">
+        <a href="https://wa.me/237690415469?text=Hello%20Enrick%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity." target="_blank" rel="noopener" class="contact-bar bar-whatsapp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.87 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a href="mailto:enrickminko@gmail.com" class="contact-bar bar-email" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>Email</span>
+        </a>
+
+        <a href="assets/cv/CV-Enrick-Schneider-Minko.pdf" download class="contact-bar bar-cv" aria-label="My CV">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+          <span data-en="My CV" data-fr="Mon CV">My CV</span>
+        </a>
       </div>
     </div>
   </section>
@@ -627,8 +653,8 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <strong>MINNKO PLEHEU SILINOU ENRICK SCHNEIDER</strong>
-        <span>Yaoundé, Cameroun • © 2026</span>
+        <strong>MINKO PLEHEU SILINOU ENRICK SCHNEIDER</strong>
+        <span>Yaoundé, Cameroon • © 2026</span>
       </div>
       <div class="footer-icons">
         <a href="https://github.com/Enrickminko" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
@@ -647,17 +673,16 @@
     </div>
   </footer>
 
-  
-  <a href="https://wa.me/237690415469?text=Bonjour%20Enrick%2C%20j'ai%20visit%C3%A9%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d'une%20opportunit%C3%A9." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contacter sur WhatsApp">
+  <a href="https://wa.me/237690415469?text=Hello%20Enrick%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity." target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.87 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
   </a>
 
   
   <div class="modal-backdrop" id="caseModal" aria-hidden="true">
     <div class="modal-dialog">
-      <button class="modal-close" id="modalClose" aria-label="Fermer">&times;</button>
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
       <div class="modal-image-wrap">
-        <img id="modalImg" src="" alt="Aperçu du projet" />
+        <img id="modalImg" src="" alt="Project Preview" />
       </div>
       <div class="modal-content">
         <span class="modal-tag" id="modalTag"></span>
@@ -665,23 +690,21 @@
         <p id="modalDesc"></p>
         <div class="modal-details">
           <div>
-            <strong data-fr="Défi & Architecture" data-en="Challenge & Architecture">Défi & Architecture</strong>
+            <strong data-en="Challenge & Architecture" data-fr="Défi & Architecture">Challenge & Architecture</strong>
             <p id="modalArch"></p>
           </div>
           <div>
-            <strong data-fr="Stack Technique" data-en="Tech Stack">Stack Technique</strong>
+            <strong data-en="Tech Stack" data-fr="Stack Technique">Tech Stack</strong>
             <div class="project-tech" id="modalStack"></div>
           </div>
         </div>
         <div class="modal-footer">
-          <a id="modalGithub" href="https://github.com/Enrickminko" target="_blank" rel="noopener" class="btn btn-gold" data-fr="Voir le dépôt GitHub" data-en="View GitHub Repository">Voir le dépôt GitHub</a>
+          <a id="modalGithub" href="https://github.com/Enrickminko" target="_blank" rel="noopener" class="btn btn-gold" data-en="View GitHub Repository" data-fr="Voir le dépôt GitHub">View GitHub Repository</a>
         </div>
       </div>
     </div>
   </div>
 
-  
-  <div class="toast" id="toast">Adresse copiée : enrickminko@gmail.com</div>
 
   <script src="script.js"></script>
 </body>

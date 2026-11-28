@@ -3,22 +3,24 @@ document.addEventListener('DOMContentLoaded', () => {
   const preloader = document.getElementById('preloader');
   const bar = document.getElementById('preloaderBar');
   const pct = document.getElementById('preloaderPercent');
-  let progress = 0;
-  const loaderInterval = setInterval(() => {
-    progress += Math.floor(Math.random() * 18) + 8;
-    if (progress >= 100) {
-      progress = 100;
-      clearInterval(loaderInterval);
-      setTimeout(() => preloader.classList.add('hidden'), 260);
-    }
-    bar.style.width = `${progress}%`;
-    pct.textContent = `${progress}%`;
-  }, 70);
+  if (preloader && bar && pct) {
+    let progress = 0;
+    const loaderInterval = setInterval(() => {
+      progress += Math.floor(Math.random() * 18) + 8;
+      if (progress >= 100) {
+        progress = 100;
+        clearInterval(loaderInterval);
+        setTimeout(() => preloader.classList.add('hidden'), 260);
+      }
+      bar.style.width = `${progress}%`;
+      pct.textContent = `${progress}%`;
+    }, 70);
+  }
 
   /* 2. Curseur personnalisé */
   const dot = document.getElementById('cursorDot');
   const ring = document.getElementById('cursorRing');
-  if (window.matchMedia('(pointer: fine)').matches) {
+  if (dot && ring && window.matchMedia('(pointer: fine)').matches) {
     window.addEventListener('mousemove', (e) => {
       dot.style.left = `${e.clientX}px`;
       dot.style.top = `${e.clientY}px`;
@@ -27,40 +29,65 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 3. Menu Mobile */
+  /* 3. Animation en gouttelettes sur le nom (Hero) */
+  const dropletTitle = document.getElementById('dropletTitle');
+  if (dropletTitle) {
+    let delay = 0.15;
+    dropletTitle.querySelectorAll('.name-line').forEach((line) => {
+      const text = line.textContent;
+      line.textContent = '';
+      [...text].forEach((ch) => {
+        const span = document.createElement('span');
+        span.className = 'droplet-char';
+        span.textContent = ch === ' ' ? '\u00A0' : ch;
+        span.style.animationDelay = `${delay}s`;
+        delay += 0.035;
+        line.appendChild(span);
+      });
+    });
+  }
+
+  /* 4. Menu Mobile */
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
-  menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
-  navLinks.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => navLinks.classList.remove('open'));
-  });
-
-  /* 4. Sélecteur Bilingue FR / EN */
-  const langToggle = document.getElementById('langToggle');
-  let currentLang = 'fr';
-  langToggle.addEventListener('click', () => {
-    currentLang = currentLang === 'fr' ? 'en' : 'fr';
-    langToggle.textContent = currentLang === 'fr' ? 'EN' : 'FR';
-    document.documentElement.lang = currentLang;
-    document.querySelectorAll('[data-fr][data-en]').forEach((el) => {
-      el.textContent = el.getAttribute(`data-${currentLang}`);
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
     });
-  });
+  }
 
-  /* 5. Révélation au scroll + Barres de compétences + Compteurs */
+  /* 5. Sélecteur Bilingue (Anglais par défaut -> Switch FR) */
+  const langToggle = document.getElementById('langToggle');
+  let currentLang = 'en';
+  document.documentElement.lang = 'en';
+
+  if (langToggle) {
+    langToggle.textContent = 'FR';
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'fr' : 'en';
+      langToggle.textContent = currentLang === 'en' ? 'FR' : 'EN';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-en][data-fr]').forEach((el) => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+    });
+  }
+
+  /* 6. Révélation au scroll + Barres de compétences + Compteurs */
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
       entry.target.classList.add('visible');
 
-      // Animer les barres de compétences
+
       if (entry.target.id === 'skillsPanel') {
         entry.target.querySelectorAll('.skill-fill').forEach((fill) => {
           fill.style.width = `${fill.dataset.width}%`;
         });
       }
 
-      // Animer les compteurs
+
       entry.target.querySelectorAll('.counter').forEach((counter) => {
         if (counter.dataset.done) return;
         counter.dataset.done = 'true';
@@ -82,59 +109,89 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-  /* 6. Contrôles du Carrousel Horizontal des Projets */
-  const track = document.getElementById('projectsTrack');
-  document.getElementById('projNext').addEventListener('click', () => {
-    track.scrollBy({ left: 480, behavior: 'smooth' });
+  /* 7. Duplication fluide des rubans infinis (Stacks, Projets, Logos & Flyers, Certifications) */
+  ['projectsMarquee', 'studioMarquee', 'certMarquee'].forEach((id) => {
+    const track = document.getElementById(id);
+    if (track) track.innerHTML += track.innerHTML;
   });
-  document.getElementById('projPrev').addEventListener('click', () => {
-    track.scrollBy({ left: -480, behavior: 'smooth' });
+  document.querySelectorAll('.stack-marquee-track').forEach((track) => {
+    track.innerHTML += track.innerHTML;
   });
 
-  /* 7. Modale Études de Cas (Captures .png + Détails) */
+  /* 8. Modale Études de Cas (Bilingue EN / FR + Délégation d'événements pour le carrousel infini) */
   const caseData = {
     globetrotter: {
-      tag: '01 / MICROSERVICES & ARCHITECTURE DISTRIBUÉE',
+      tag: { en: 'MICROSERVICES & DISTRIBUTED ARCHITECTURE', fr: 'MICROSERVICES & ARCHITECTURE DISTRIBUÉE' },
       title: 'GlobeTrotter Microservice',
       img: 'assets/projets/1-globetrotter.png',
-      desc: 'Système distribué de recommandation de voyage initialement conçu comme un monolithe puis refactorisé en une architecture microservices résiliente et scalable.',
-      arch: 'Découpage métier par services indépendants, communication inter-services, conteneurisation Docker et orchestration des APIs.',
+      desc: {
+        en: 'Distributed travel recommendation system originally built as a monolith and refactored into a scalable microservices architecture.',
+        fr: 'Système distribué de recommandation de voyage initialement conçu comme un monolithe puis refactorisé en une architecture microservices évolutive.'
+      },
+      arch: {
+        en: 'Domain-driven service decomposition, inter-service communication, Docker containerization, and API orchestration.',
+        fr: 'Découpage métier par services indépendants, communication inter-services, conteneurisation Docker et orchestration des APIs.'
+      },
       stack: ['Microservices', 'Python', 'Docker', 'REST API', 'Git'],
       github: 'https://github.com/Enrickminko/globetrotter-microservice'
     },
     schoolink: {
-      tag: '02 / APPLICATION MOBILE FLUTTER',
+      tag: { en: 'FLUTTER MOBILE APPLICATION', fr: 'APPLICATION MOBILE FLUTTER' },
       title: 'Schoolink',
       img: 'assets/projets/2-schoolink.png',
-      desc: 'Application mobile centralisant les informations clés des universités locales : filières, frais de scolarité, critères d’admission et localisation.',
-      arch: 'Architecture mobile multiplateforme fluide en Flutter/Dart avec recherche filtrée instantanée et interface pensée pour les étudiants.',
+      desc: {
+        en: 'Mobile application centralizing key information about local universities: programs, tuition fees, admission criteria, and location.',
+        fr: 'Application mobile centralisant les informations clés des universités locales : filières, frais de scolarité, critères d’admission et localisation.'
+      },
+      arch: {
+        en: 'Cross-platform Flutter/Dart mobile architecture with instant filtered search and a student-focused UI.',
+        fr: 'Architecture mobile multiplateforme fluide en Flutter/Dart avec recherche filtrée instantanée et interface pensée pour les étudiants.'
+      },
       stack: ['Flutter', 'Dart', 'UI/UX Mobile', 'REST API'],
       github: 'https://github.com/Enrickminko'
     },
     thesispulse: {
-      tag: '03 / PLATEFORME INTELLIGENTE PFE',
+      tag: { en: 'INTELLIGENT THESIS PLATFORM', fr: 'PLATEFORME INTELLIGENTE PFE' },
       title: 'ThesisPulse',
       img: 'assets/projets/3-thesispulse.png',
-      desc: 'Plateforme intelligente dédiée à la gestion, au suivi et à l’analyse automatisée des Projets de Fin d’Études (PFE) pour étudiants et encadreurs.',
-      arch: 'Backend Python (FastAPI/Django) couplé à un module d’analyse automatisée, base PostgreSQL et interface réactive.',
+      desc: {
+        en: 'Intelligent platform dedicated to managing, tracking, and automating Final Year Projects (PFE) for students and supervisors.',
+        fr: 'Plateforme intelligente dédiée à la gestion, au suivi et à l’analyse automatisée des Projets de Fin d’Études (PFE) pour étudiants et encadreurs.'
+      },
+      arch: {
+        en: 'Python Backend (FastAPI/Django) coupled with an automated analysis module, PostgreSQL database, and reactive interface.',
+        fr: 'Backend Python (FastAPI/Django) couplé à un module d’analyse automatisée, base PostgreSQL et interface réactive.'
+      },
       stack: ['Python', 'Django / FastAPI', 'React', 'PostgreSQL'],
       github: 'https://github.com/Enrickminko'
     },
     lgdb: {
-      tag: '04 / APPLICATION DE GESTION MÉTIER',
-      title: 'LGDB — Gestion Dépôt de Boissons',
+      tag: { en: 'BUSINESS MANAGEMENT APP', fr: 'APPLICATION DE GESTION MÉTIER' },
+      title: 'LGDB — Beverage Depot Management',
       img: 'assets/projets/4-lgdb.png',
-      desc: 'Solution logicielle complète pour piloter un dépôt de boissons : gestion des entrées/sorties de stock, ventes quotidiennes, facturation et suivi de rentabilité.',
-      arch: 'Modélisation relationnelle stricte des flux de stocks, tableau de bord analytique temps réel et ergonomie rapide au comptoir.',
-      stack: ['Full-Stack Web', 'JavaScript', 'PostgreSQL', 'Dashboard UI'],
+      desc: {
+        en: 'Complete software solution to run a beverage depot: inventory inflows/outflows, daily sales, billing, and profitability tracking.',
+        fr: 'Solution logicielle complète pour piloter un dépôt de boissons : gestion des entrées/sorties de stock, ventes quotidiennes, facturation et suivi de rentabilité.'
+      },
+      arch: {
+        en: 'Strict relational modeling of stock flows, real-time analytics dashboard, and fast counter ergonomics.',
+        fr: 'Modélisation relationnelle stricte des flux de stocks, tableau de bord analytique temps réel et ergonomie rapide au comptoir.'
+      },
+      stack: ['Web App', 'JavaScript', 'PostgreSQL', 'Dashboard UI'],
       github: 'https://github.com/Enrickminko'
     },
     eventbook: {
-      tag: '05 / PLATEFORME WEB ÉVÉNEMENTIELLE',
+      tag: { en: 'EVENT WEB PLATFORM', fr: 'PLATEFORME WEB ÉVÉNEMENTIELLE' },
       title: 'Eventbook',
       img: 'assets/projets/5-eventbook.png',
-      desc: 'Application web permettant de créer, publier, planifier et gérer des événements ainsi que les inscriptions des participants.',
-      arch: 'Architecture web MVC en PHP avec gestion sécurisée des utilisateurs, base de données relationnelle et interface responsive.',
+      desc: {
+        en: 'Web application for creating, publishing, scheduling, and managing events along with attendee registrations.',
+        fr: 'Application web permettant de créer, publier, planifier et gérer des événements ainsi que les inscriptions des participants.'
+      },
+      arch: {
+        en: 'MVC web architecture in PHP with secure user management, relational database, and responsive interface.',
+        fr: 'Architecture web MVC en PHP avec gestion sécurisée des utilisateurs, base de données relationnelle et interface responsive.'
+      },
       stack: ['PHP', 'HTML5 / CSS3', 'JavaScript', 'MySQL'],
       github: 'https://github.com/Enrickminko/eventbook'
     }
@@ -149,58 +206,44 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalStack = document.getElementById('modalStack');
   const modalGithub = document.getElementById('modalGithub');
 
-  document.querySelectorAll('.open-case-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const data = caseData[btn.dataset.project];
-      if (!data) return;
-      modalImg.src = data.img;
-      modalTag.textContent = data.tag;
-      modalTitle.textContent = data.title;
-      modalDesc.textContent = data.desc;
-      modalArch.textContent = data.arch;
-      modalGithub.href = data.github;
-      modalStack.innerHTML = data.stack.map((s) => `<span>${s}</span>`).join('');
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
-    });
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.open-case-btn');
+    if (!btn || !modal) return;
+    const data = caseData[btn.dataset.project];
+    if (!data) return;
+
+    modalImg.src = data.img;
+    modalTag.textContent = data.tag[currentLang];
+    modalTitle.textContent = data.title;
+    modalDesc.textContent = data.desc[currentLang];
+    modalArch.textContent = data.arch[currentLang];
+    modalGithub.href = data.github;
+    modalStack.innerHTML = data.stack.map((s) => `<span>${s}</span>`).join('');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
   });
 
-  const closeModal = () => {
-    modal.classList.remove('open');
-    modal.setAttribute('aria-hidden', 'true');
-  };
-  document.getElementById('modalClose').addEventListener('click', closeModal);
-  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-  window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  if (modal) {
+    const closeModal = () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    };
+    const modalClose = document.getElementById('modalClose');
+    if (modalClose) modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+  }
 
-  /* 8. Filtres du Studio Créatif */
+  /* 9. Filtres Logos & Flyers */
   document.querySelectorAll('.filter-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
       btn.classList.add('active');
       const filter = btn.dataset.filter;
-      document.querySelectorAll('.studio-card').forEach((card) => {
+      document.querySelectorAll('#studioMarquee .studio-card').forEach((card) => {
         card.classList.toggle('hidden', filter !== 'all' && card.dataset.cat !== filter);
       });
     });
-  });
 
-  /* 9. Duplication fluide du ruban de certifications */
-  const marquee = document.getElementById('certMarquee');
-  if (marquee) {
-    marquee.innerHTML += marquee.innerHTML;
-  }
-
-  /* 10. Copie rapide de l'e-mail + Toast */
-  const copyBtn = document.getElementById('copyEmailBtn');
-  const toast = document.getElementById('toast');
-  copyBtn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(copyBtn.dataset.email);
-      toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2600);
-    } catch {
-      window.location.href = `mailto:${copyBtn.dataset.email}`;
-    }
   });
 });
