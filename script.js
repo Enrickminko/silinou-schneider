@@ -1,5 +1,27 @@
 document.addEventListener('DOMContentLoaded', () => {
-  /* 1. Preloader cinétique */
+  /* 1. Découpage en lettres gouttelettes + déclenchement après le preloader */
+  const dropletTitle = document.getElementById('dropletTitle');
+  if (dropletTitle) {
+    let delay = 0.05;
+    dropletTitle.querySelectorAll('.name-line').forEach((line) => {
+      const text = line.textContent;
+      line.textContent = '';
+      [...text].forEach((ch) => {
+        const span = document.createElement('span');
+        span.className = 'droplet-char';
+        span.textContent = ch === ' ' ? '\u00A0' : ch;
+        span.style.animationDelay = `${delay}s`;
+        delay += 0.045;
+        line.appendChild(span);
+      });
+    });
+  }
+
+  const triggerDroplets = () => {
+    if (dropletTitle) dropletTitle.classList.add('animate');
+  };
+
+  /* 2. Preloader cinétique */
   const preloader = document.getElementById('preloader');
   const bar = document.getElementById('preloaderBar');
   const pct = document.getElementById('preloaderPercent');
@@ -10,14 +32,19 @@ document.addEventListener('DOMContentLoaded', () => {
       if (progress >= 100) {
         progress = 100;
         clearInterval(loaderInterval);
-        setTimeout(() => preloader.classList.add('hidden'), 260);
+        setTimeout(() => {
+          preloader.classList.add('hidden');
+          setTimeout(triggerDroplets, 200);
+        }, 240);
       }
       bar.style.width = `${progress}%`;
       pct.textContent = `${progress}%`;
-    }, 70);
+    }, 65);
+  } else {
+    triggerDroplets();
   }
 
-  /* 2. Curseur personnalisé */
+  /* 3. Curseur personnalisé */
   const dot = document.getElementById('cursorDot');
   const ring = document.getElementById('cursorRing');
   if (dot && ring && window.matchMedia('(pointer: fine)').matches) {
@@ -29,24 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 3. Animation en gouttelettes sur le nom (Hero) */
-  const dropletTitle = document.getElementById('dropletTitle');
-  if (dropletTitle) {
-    let delay = 0.15;
-    dropletTitle.querySelectorAll('.name-line').forEach((line) => {
-      const text = line.textContent;
-      line.textContent = '';
-      [...text].forEach((ch) => {
-        const span = document.createElement('span');
-        span.className = 'droplet-char';
-        span.textContent = ch === ' ' ? '\u00A0' : ch;
-        span.style.animationDelay = `${delay}s`;
-        delay += 0.035;
-        line.appendChild(span);
-      });
-    });
-  }
-
+  
   /* 4. Menu Mobile */
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
@@ -78,6 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
+ 
       entry.target.classList.add('visible');
 
 
@@ -85,6 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
         entry.target.querySelectorAll('.skill-fill').forEach((fill) => {
           fill.style.width = `${fill.dataset.width}%`;
         });
+
+ 
       }
 
 
@@ -109,7 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-  /* 7. Duplication fluide des rubans infinis (Stacks, Projets, Logos & Flyers, Certifications) */
+  /* 7. Duplication fluide des rubans infinis */
   ['projectsMarquee', 'studioMarquee', 'certMarquee'].forEach((id) => {
     const track = document.getElementById(id);
     if (track) track.innerHTML += track.innerHTML;
@@ -118,7 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     track.innerHTML += track.innerHTML;
   });
 
-  /* 8. Modale Études de Cas (Bilingue EN / FR + Délégation d'événements pour le carrousel infini) */
+  /* 8. Modale Études de Cas */
   const caseData = {
     globetrotter: {
       tag: { en: 'MICROSERVICES & DISTRIBUTED ARCHITECTURE', fr: 'MICROSERVICES & ARCHITECTURE DISTRIBUÉE' },
@@ -243,7 +256,8 @@ document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('#studioMarquee .studio-card').forEach((card) => {
         card.classList.toggle('hidden', filter !== 'all' && card.dataset.cat !== filter);
       });
+ 
     });
-
+ 
   });
 });
