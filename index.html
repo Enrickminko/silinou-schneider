@@ -23,21 +23,20 @@
 
 
   <div class="global-bg" aria-hidden="true"></div>
-
+ 
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
   <div class="preloader" id="preloader">
-    <div class="preloader-inner">
-      <span class="preloader-tag">MINKO ENRICK SCHNEIDER</span>
-      <div class="preloader-bar-wrap">
-        <div class="preloader-bar" id="preloaderBar"></div>
-      </div>
-      <span class="preloader-percent" id="preloaderPercent">0%</span>
+    <div class="preloader-emblem-wrap">
+      <svg class="preloader-svg" viewBox="0 0 140 140" width="148" height="148" fill="none" aria-hidden="true">
+        <polygon points="70,6 134,70 70,134 6,70" stroke="#D4A017" stroke-width="2.5" />
+        <polygon points="70,22 118,70 70,118 22,70" stroke="rgba(212,160,23,0.45)" stroke-width="1.4" />
+      </svg>
+      <span class="preloader-mses">MSES</span>
     </div>
   </div>
 
-  
   <header class="navbar" id="navbar">
     <a href="#hero" class="brand brand-mses" aria-label="MSES Home">
       <span class="mses-emblem">
@@ -56,6 +55,7 @@
       <a href="#services" data-en="Services" data-fr="Services">Services</a>
       <a href="#projects" data-en="Projects" data-fr="Projets">Projects</a>
       <a href="#studio" data-en="Logos & Flyers" data-fr="Logos & Flyers">Logos & Flyers</a>
+      <a href="#experience" data-en="Experience" data-fr="Expérience">Experience</a>
       <a href="#certifications" data-en="Certifications" data-fr="Certifications">Certifications</a>
       <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
     </nav>
@@ -68,7 +68,6 @@
     </div>
   </header>
 
-  
   <section class="hero" id="hero">
     <div class="hero-portrait-bg" aria-hidden="true"></div>
     <div class="hero-gradient-overlay" aria-hidden="true"></div>
@@ -117,7 +116,6 @@
     </div>
   </section>
 
-  
   <section class="metrics-band">
     <div class="container metrics-grid">
       <div class="metric-item reveal">
@@ -139,7 +137,6 @@
     </div>
   </section>
 
-  
   <section class="section" id="about">
     <div class="container">
       <div class="section-header reveal">
@@ -148,8 +145,8 @@
 
       <div class="about-grid">
         <div class="about-card reveal">
-          <p data-en="Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, and DevOps to turn ideas into shipped digital products." data-fr="Étudiant en Génie Logiciel à The ICT University (Yaoundé) avec une expérience en entreprise chez Tech Fast. Je combine Frontend, Backend, Microservices, Design UI et DevOps pour transformer des idées en produits digitaux complets.">
-            Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, and DevOps to turn ideas into shipped digital products.
+          <p data-en="Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, DevOps, and IT system setup to turn ideas into shipped digital products." data-fr="Étudiant en Génie Logiciel à The ICT University (Yaoundé) avec une expérience en entreprise chez Tech Fast. Je combine Frontend, Backend, Microservices, Design UI, DevOps et installation système pour transformer des idées en produits digitaux complets.">
+            Software Engineering student at The ICT University (Yaoundé) with industry experience at Tech Fast. I combine Frontend, Backend, Microservices, UI Design, DevOps, and IT system setup to turn ideas into shipped digital products.
           </p>
 
           <div class="stack-marquee-wrap">
@@ -169,6 +166,10 @@
               <span class="tech-pill"><img src="https://cdn.simpleicons.org/docker/d4a017" alt="" />Docker</span>
               <span class="tech-pill"><img src="https://cdn.simpleicons.org/nginx/d4a017" alt="" />Nginx</span>
               <span class="tech-pill"><img src="https://cdn.simpleicons.org/linux/d4a017" alt="" />Linux</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/debian/d4a017" alt="" />Debian</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/kalilinux/d4a017" alt="" />Kali Linux</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/windows11/d4a017" alt="" />Windows 10/11</span>
+              <span class="tech-pill"><img src="https://cdn.simpleicons.org/microsoftoffice/d4a017" alt="" />MS Office</span>
               <span class="tech-pill"><img src="https://cdn.simpleicons.org/git/d4a017" alt="" />Git</span>
             </div>
           </div>
@@ -209,10 +210,10 @@
 
           <div class="skill-row">
             <div class="skill-meta">
-              <span data-en="DevOps & Infrastructure (Docker, Nginx, Linux)" data-fr="DevOps & Infrastructure (Docker, Nginx, Linux)">DevOps & Infrastructure (Docker, Nginx, Linux)</span>
-              <span class="skill-pct">76%</span>
+              <span data-en="DevOps, OS Setup & IT Support" data-fr="DevOps, Installation OS & Support IT">DevOps, OS Setup & IT Support</span>
+              <span class="skill-pct">84%</span>
             </div>
-            <div class="skill-track"><div class="skill-fill" data-width="76"></div></div>
+            <div class="skill-track"><div class="skill-fill" data-width="84"></div></div>
           </div>
 
           <div class="skill-row">
@@ -227,43 +228,54 @@
     </div>
   </section>
 
-  
   <section class="section" id="description">
     <div class="container">
       <div class="section-header reveal">
         <h2 class="section-title" data-en="Description" data-fr="Description">Description</h2>
       </div>
 
-      <div class="description-grid reveal">
-        <div class="desc-item">
-          <span class="desc-label" data-en="Full Name" data-fr="Nom Complet">Full Name</span>
-          <strong>Minko Pleheu Silinou Enrick Schneider</strong>
-        </div>
-        <div class="desc-item">
-          <span class="desc-label" data-en="Role" data-fr="Rôle">Role</span>
-          <strong data-en="Frontend, Backend, UI Design & DevOps" data-fr="Frontend, Backend, Design UI & DevOps">Frontend, Backend, UI Design & DevOps</strong>
-        </div>
-        <div class="desc-item">
-          <span class="desc-label" data-en="Location" data-fr="Localisation">Location</span>
-          <strong>Yaoundé, Cameroon</strong>
-        </div>
-        <div class="desc-item">
-          <span class="desc-label" data-en="Email" data-fr="E-mail">Email</span>
-          <strong><a href="mailto:enrickminko@gmail.com">enrickminko@gmail.com</a></strong>
-        </div>
-        <div class="desc-item">
-          <span class="desc-label" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp">Phone / WhatsApp</span>
-          <strong><a href="https://wa.me/237690415469" target="_blank" rel="noopener">+237 690 41 54 69</a></strong>
-        </div>
-        <div class="desc-item">
-          <span class="desc-label" data-en="Availability" data-fr="Disponibilité">Availability</span>
-          <strong class="desc-status">
+      <div class="passport-card reveal">
+        <div class="passport-seal">
+          <div class="passport-emblem">
+            <svg viewBox="0 0 64 64" width="60" height="60" fill="none" aria-hidden="true">
+              <polygon points="32,4 60,32 32,60 4,32" stroke="#D4A017" stroke-width="1.8" />
+              <polygon points="32,12 52,32 32,52 12,32" stroke="rgba(212,160,23,0.45)" stroke-width="1" />
+            </svg>
+            <span>MSES</span>
+          </div>
+          <div class="passport-badge">
             <span class="status-dot"></span>
-            <span data-en="Available — Open to opportunities" data-fr="Disponible — Ouvert aux opportunités">Available — Open to opportunities</span>
-          </strong>
+            <span data-en="Available" data-fr="Disponible">Available</span>
+          </div>
+          <p class="passport-sub" data-en="Open to opportunities" data-fr="Ouvert aux opportunités">Open to opportunities</p>
+        </div>
+
+        <div class="passport-details">
+          <div class="passport-row">
+            <span class="passport-label" data-en="Full Name" data-fr="Nom Complet">Full Name</span>
+            <strong class="passport-value">Minko Pleheu Silinou Enrick Schneider</strong>
+          </div>
+          <div class="passport-row">
+            <span class="passport-label" data-en="Role" data-fr="Rôle">Role</span>
+            <strong class="passport-value" data-en="Frontend, Backend, UI Design & DevOps" data-fr="Frontend, Backend, Design UI & DevOps">Frontend, Backend, UI Design & DevOps</strong>
+          </div>
+          <div class="passport-row">
+            <span class="passport-label" data-en="Location" data-fr="Localisation">Location</span>
+            <strong class="passport-value">Yaoundé, Cameroon</strong>
+          </div>
+          <div class="passport-row">
+            <span class="passport-label" data-en="Email" data-fr="E-mail">Email</span>
+            <strong class="passport-value"><a href="mailto:enrickminko@gmail.com">enrickminko@gmail.com</a></strong>
+          </div>
+          <div class="passport-row">
+            <span class="passport-label" data-en="Phone / WhatsApp" data-fr="Téléphone / WhatsApp">Phone / WhatsApp</span>
+            <strong class="passport-value"><a href="https://wa.me/237690415469" target="_blank" rel="noopener">+237 690 41 54 69</a></strong>
+          </div>
         </div>
       </div>
     </div>
+ 
+ 
   </section>
 
 
@@ -302,6 +314,19 @@
           </article>
 
           <article class="wheel-card" style="--i:3;">
+            <h3 data-en="System Setup & IT" data-fr="Installation OS & IT">System Setup & IT</h3>
+            <p data-en="Windows 10/11, Debian, Kali Linux & Microsoft Office (Word, Excel, PowerPoint) setup on any machine." data-fr="Installation Windows 10/11, Debian, Kali Linux & Pack Microsoft Office (Word, Excel, PowerPoint) sur toute machine.">
+              Windows 10/11, Debian, Kali Linux & Microsoft Office (Word, Excel, PowerPoint) setup on any machine.
+            </p>
+            <div class="service-icons">
+              <img src="https://cdn.simpleicons.org/windows11/d4a017" alt="Windows" title="Windows 10 / 11" />
+              <img src="https://cdn.simpleicons.org/debian/d4a017" alt="Debian" title="Debian" />
+              <img src="https://cdn.simpleicons.org/kalilinux/d4a017" alt="Kali Linux" title="Kali Linux" />
+              <img src="https://cdn.simpleicons.org/microsoftoffice/d4a017" alt="Microsoft Office" title="Pack Office (Word, Excel, PowerPoint)" />
+            </div>
+          </article>
+
+          <article class="wheel-card" style="--i:4;">
             <h3 data-en="Project Management" data-fr="Gestion de Projet">Project Management</h3>
             <p data-en="Scoping, planning, and structured execution following Google standards." data-fr="Cadrage, planification et exécution structurée selon les standards Google.">
               Scoping, planning, and structured execution following Google standards.
@@ -312,12 +337,11 @@
     </div>
   </section>
 
-  
   <section class="section projects-section" id="projects">
     <div class="container">
       <div class="section-header reveal">
         <h2 class="section-title" data-en="Projects" data-fr="Projets">Projects</h2>
-  
+
       </div>
  
     </div>
@@ -392,7 +416,6 @@
     </div>
   </section>
 
-  
   <section class="section" id="studio">
     <div class="container">
       <div class="section-header-row reveal">
@@ -444,7 +467,6 @@
     </div>
   </section>
 
-  
   <section class="section" id="workflow">
     <div class="container">
       <div class="section-header reveal">
@@ -480,11 +502,11 @@
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
+
   <section class="section" id="experience">
     <div class="container">
       <div class="section-header reveal">
-        <h2 class="section-title" data-en="Experience & Background" data-fr="Parcours & Expérience">Experience & Background</h2>
+        <h2 class="section-title" data-en="Experience" data-fr="Expérience">Experience</h2>
       </div>
 
       <div class="timeline-testimonial-grid">
@@ -496,6 +518,7 @@
               Design and development of web interfaces and business APIs, team collaboration, and application deployment.
             </p>
           </div>
+
           <div class="timeline-item">
             <span class="timeline-date" data-en="2022 — Present" data-fr="2022 — Présent">2022 — Present</span>
             <h3>The ICT University (Yaoundé)</h3>
@@ -503,6 +526,15 @@
               Software Engineering degree focusing on Distributed Architectures, Web & Mobile Development, and Project Management.
             </p>
           </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date" data-en="Field & Technical Skills" data-fr="Compétences Terrain">Field & Technical Skills</span>
+            <h3 data-en="Electrical & Plumbing Maintenance" data-fr="Électricité & Plomberie">Electrical & Plumbing Maintenance</h3>
+            <p data-en="Hands-on troubleshooting, residential electrical wiring, and practical plumbing maintenance alongside IT hardware and OS installations." data-fr="Dépannage pratique, installations électriques domestiques et entretien en plomberie, en complément de la maintenance informatique et des installations systèmes.">
+              Hands-on troubleshooting, residential electrical wiring, and practical plumbing maintenance alongside IT hardware and OS installations.
+            </p>
+          </div>
+
           <div class="timeline-item">
             <span class="timeline-date">2021</span>
             <h3 data-en="High School Diploma (Baccalauréat)" data-fr="Obtention du Baccalauréat">High School Diploma (Baccalauréat)</h3>
@@ -512,26 +544,80 @@
           </div>
         </div>
 
-        <div class="testimonials-col reveal">
-          <blockquote class="testimonial-card">
-            <p data-en="“Enrick combines strong Backend architectural rigor with a rare eye for design and user experience. He delivers fast and cleanly.”" data-fr="« Enrick allie une vraie rigueur sur l'architecture Backend à un sens du détail rare sur le design et l'expérience utilisateur. Il livre vite et proprement. »">
-              “Enrick combines strong Backend architectural rigor with a rare eye for design and user experience. He delivers fast and cleanly.”
-            </p>
-            <footer>— Technical Lead, <span>Tech Fast</span></footer>
-          </blockquote>
+        <div class="feedback-cascade-col reveal">
+          <div class="notif-cascade" id="notifCascade">
+            <div class="notif-pill">
+              <div class="notif-avatar">TF</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>Tech Fast</strong>
+                  <span class="notif-stars" aria-label="4 out of 5">★★★★☆ <small>4.0</small></span>
+                </div>
+                <p>Très solide sur l'API Python et le Front-End ; la partie Docker a pris un peu plus de temps mais le livrable final était propre.</p>
+              </div>
+            </div>
 
-          <blockquote class="testimonial-card">
-            <p data-en="“From visual identity to promotional assets, his work immediately gave our brand a credible, high-end presence.”" data-fr="« De l'identité visuelle jusqu'aux supports promotionnels, son travail a immédiatement donné une image professionnelle et crédible à notre marque. »">
-              “From visual identity to promotional assets, his work immediately gave our brand a credible, high-end presence.”
-            </p>
-            <footer>— Branding Client, <span>LP Shopping Libreville</span></footer>
-          </blockquote>
+            <div class="notif-pill">
+              <div class="notif-avatar">MK</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>Marc-Antoine K.</strong>
+                  <span class="notif-stars" aria-label="5 out of 5">★★★★★ <small>5.0</small></span>
+                </div>
+                <p>Clean REST architecture and fast delivery on our inventory dashboard. Clear communication throughout the sprints.</p>
+              </div>
+            </div>
+
+            <div class="notif-pill">
+              <div class="notif-avatar">LP</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>LP Shopping LBV</strong>
+                  <span class="notif-stars" aria-label="4.5 out of 5">★★★★½ <small>4.5</small></span>
+                </div>
+                <p>Logo et flyers livrés avec un vrai sens du détail. Une petite retouche sur les formats réseaux sociaux mais résultat très pro.</p>
+              </div>
+            </div>
+
+            <div class="notif-pill">
+              <div class="notif-avatar">SN</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>Sarah N.</strong>
+                  <span class="notif-stars" aria-label="3.5 out of 5">★★★½☆ <small>3.5</small></span>
+                </div>
+                <p>Good command of React and database modeling. DevOps setup took a bit of back-and-forth, yet he stayed proactive until it ran smoothly.</p>
+              </div>
+            </div>
+
+            <div class="notif-pill">
+              <div class="notif-avatar">IT</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>Cabinet Yaoundé</strong>
+                  <span class="notif-stars" aria-label="3 out of 5">★★★☆☆ <small>3.0</small></span>
+                </div>
+                <p>Installation propre de Windows 11, Debian et du pack Office sur nos postes, plus dépannage électrique rapide et sérieux.</p>
+              </div>
+            </div>
+
+            <div class="notif-pill">
+              <div class="notif-avatar">EB</div>
+              <div class="notif-body">
+                <div class="notif-top">
+                  <strong>Eventbook User</strong>
+                  <span class="notif-stars" aria-label="2.5 out of 5">★★½☆☆ <small>2.5</small></span>
+                </div>
+                <p>Intuitive booking UI; had a few mobile loading delays at launch, quickly patched in the next release.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CERTIFICATIONS -->
+
   <section class="section certs-section" id="certifications">
     <div class="container">
       <div class="section-header reveal">
@@ -554,7 +640,7 @@
     </div>
 
     <div class="marquee-container">
-            <div class="marquee-track" id="certMarquee">
+      <div class="marquee-track" id="certMarquee">
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Agile Project Management</h4>
@@ -562,7 +648,8 @@
           <div class="cert-links">
             <a href="assets/certifications/certif-1-agile.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/AFPQEY268HRO" target="_blank" rel="noopener">Verify</a>
-          </div>        </div>
+          </div>
+        </div>
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Execution: Running the Project</h4>
@@ -570,7 +657,8 @@
           <div class="cert-links">
             <a href="assets/certifications/certif-2-execution.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/AAP5PXDB3WUF" target="_blank" rel="noopener">Verify</a>
-          </div>        </div>
+          </div>
+        </div>
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Planning: Putting It All Together</h4>
@@ -579,7 +667,7 @@
             <a href="assets/certifications/certif-3-planning.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/YUWI3NICBLGX" target="_blank" rel="noopener">Verify</a>
           </div>
-      </div>
+        </div>
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Project Initiation: Starting a Successful Project</h4>
@@ -587,7 +675,8 @@
           <div class="cert-links">
             <a href="assets/certifications/certif-4-initiation.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/BLW32B5IT3WP" target="_blank" rel="noopener">Verify</a>
-          </div>        </div>
+          </div>
+        </div>
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Foundations of Project Management</h4>
@@ -595,7 +684,8 @@
           <div class="cert-links">
             <a href="assets/certifications/certif-5-foundations.pdf" target="_blank">PDF</a>
             <a href="https://coursera.org/verify/REY7I92LUAXZ" target="_blank" rel="noopener">Verify</a>
-          </div>        </div>
+          </div>
+        </div>
         <div class="cert-card">
           <span class="cert-issuer">Google • Coursera</span>
           <h4>Accelerate Your Job Search with AI</h4>
@@ -609,7 +699,6 @@
     </div>
   </section>
 
-  
   <section class="section contact-section" id="contact">
     <div class="container contact-box reveal">
       <h2 class="contact-title" data-en="Ready to build your next project?" data-fr="Prêt à bâtir votre prochain projet ?">Ready to build your next project?</h2>
@@ -663,7 +752,7 @@
     <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.87 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
   </a>
 
-  <!-- MODAL -->
+
   <div class="modal-backdrop" id="caseModal" aria-hidden="true">
     <div class="modal-dialog">
       <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>

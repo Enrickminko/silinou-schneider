@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  /* 1. Découpage en lettres gouttelettes + déclenchement après le preloader */
+
   const dropletTitle = document.getElementById('dropletTitle');
   if (dropletTitle) {
     let delay = 0.05;
@@ -21,30 +21,18 @@ document.addEventListener('DOMContentLoaded', () => {
     if (dropletTitle) dropletTitle.classList.add('animate');
   };
 
-  /* 2. Preloader cinétique */
+
   const preloader = document.getElementById('preloader');
-  const bar = document.getElementById('preloaderBar');
-  const pct = document.getElementById('preloaderPercent');
-  if (preloader && bar && pct) {
-    let progress = 0;
-    const loaderInterval = setInterval(() => {
-      progress += Math.floor(Math.random() * 18) + 8;
-      if (progress >= 100) {
-        progress = 100;
-        clearInterval(loaderInterval);
-        setTimeout(() => {
-          preloader.classList.add('hidden');
-          setTimeout(triggerDroplets, 200);
-        }, 240);
-      }
-      bar.style.width = `${progress}%`;
-      pct.textContent = `${progress}%`;
-    }, 65);
+  if (preloader) {
+    setTimeout(() => {
+      preloader.classList.add('hidden');
+      setTimeout(triggerDroplets, 220);
+    }, 1300);
   } else {
     triggerDroplets();
   }
 
-  /* 3. Curseur personnalisé */
+
   const dot = document.getElementById('cursorDot');
   const ring = document.getElementById('cursorRing');
   if (dot && ring && window.matchMedia('(pointer: fine)').matches) {
@@ -56,8 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  
-  /* 4. Menu Mobile */
+
+
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
   if (menuToggle && navLinks) {
@@ -67,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 5. Sélecteur Bilingue (Anglais par défaut -> Switch FR) */
+
   const langToggle = document.getElementById('langToggle');
   let currentLang = 'en';
   document.documentElement.lang = 'en';
@@ -84,11 +72,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* 6. Révélation au scroll + Barres de compétences + Compteurs */
+
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
- 
+
       entry.target.classList.add('visible');
 
 
@@ -96,8 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
         entry.target.querySelectorAll('.skill-fill').forEach((fill) => {
           fill.style.width = `${fill.dataset.width}%`;
         });
-
- 
+  
       }
 
 
@@ -122,7 +109,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-  /* 7. Duplication fluide des rubans infinis */
+  const notifCascade = document.getElementById('notifCascade');
+  if (notifCascade) {
+    const pills = notifCascade.querySelectorAll('.notif-pill');
+    let activeIdx = 0;
+    let paused = false;
+
+    const pulseNext = () => {
+      if (paused || !pills.length) return;
+      pills.forEach((p) => p.classList.remove('active-wave'));
+      pills[activeIdx].classList.add('active-wave');
+      activeIdx = (activeIdx + 1) % pills.length;
+    };
+
+    pulseNext();
+    setInterval(pulseNext, 2600);
+
+    notifCascade.addEventListener('mouseenter', () => { paused = true; });
+    notifCascade.addEventListener('mouseleave', () => { paused = false; });
+    notifCascade.addEventListener('touchstart', () => { paused = true; }, { passive: true });
+    notifCascade.addEventListener('touchend', () => { paused = false; }, { passive: true });
+  }
+
   ['projectsMarquee', 'studioMarquee', 'certMarquee'].forEach((id) => {
     const track = document.getElementById(id);
     if (track) track.innerHTML += track.innerHTML;
@@ -131,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
     track.innerHTML += track.innerHTML;
   });
 
-  /* 8. Modale Études de Cas */
+
   const caseData = {
     globetrotter: {
       tag: { en: 'MICROSERVICES & DISTRIBUTED ARCHITECTURE', fr: 'MICROSERVICES & ARCHITECTURE DISTRIBUÉE' },
@@ -247,7 +255,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   }
 
-  /* 9. Filtres Logos & Flyers */
+
   document.querySelectorAll('.filter-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
@@ -258,6 +266,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
  
     });
- 
+
   });
 });
